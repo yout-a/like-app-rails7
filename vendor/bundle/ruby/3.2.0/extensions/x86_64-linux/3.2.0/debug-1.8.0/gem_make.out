@@ -1,0 +1,19 @@
+current directory: /home/koba/projects/like-app-rails7/vendor/bundle/ruby/3.2.0/gems/debug-1.8.0/ext/debug
+/home/koba/.rbenv/versions/3.2.3/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/koba/projects/like-app-rails7/vendor/bundle/ruby/3.2.0/gems/debug-1.8.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250821-1039230-yzjaof sitelibdir\=./.gem.20250821-1039230-yzjaof clean
+
+current directory: /home/koba/projects/like-app-rails7/vendor/bundle/ruby/3.2.0/gems/debug-1.8.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250821-1039230-yzjaof sitelibdir\=./.gem.20250821-1039230-yzjaof
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/koba/projects/like-app-rails7/vendor/bundle/ruby/3.2.0/gems/debug-1.8.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250821-1039230-yzjaof sitelibdir\=./.gem.20250821-1039230-yzjaof install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20250821-1039230-yzjaof/debug
+
+current directory: /home/koba/projects/like-app-rails7/vendor/bundle/ruby/3.2.0/gems/debug-1.8.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250821-1039230-yzjaof sitelibdir\=./.gem.20250821-1039230-yzjaof clean
