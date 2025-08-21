@@ -10,7 +10,16 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.1].define(version: 2023_06_30_120519) do
+ActiveRecord::Schema[7.1].define(version: 2025_08_21_145626) do
+  create_table "likes", charset: "utf8mb3", collation: "utf8mb3_general_ci", force: :cascade do |t|
+    t.bigint "user_id"
+    t.bigint "tweet_id"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["tweet_id"], name: "index_likes_on_tweet_id"
+    t.index ["user_id"], name: "index_likes_on_user_id"
+  end
+
   create_table "tweets", charset: "utf8mb3", collation: "utf8mb3_general_ci", force: :cascade do |t|
     t.string "text"
     t.bigint "user_id"
@@ -32,5 +41,7 @@ ActiveRecord::Schema[7.1].define(version: 2023_06_30_120519) do
     t.index ["reset_password_token"], name: "index_users_on_reset_password_token", unique: true
   end
 
+  add_foreign_key "likes", "tweets"
+  add_foreign_key "likes", "users"
   add_foreign_key "tweets", "users"
 end
